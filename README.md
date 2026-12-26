@@ -1,2 +1,21 @@
-# offline-science-benchmark
-Machine learning course project: closed-book science benchmark pilots
+# 断网 / 闭卷科学推理 Benchmark
+
+机器学习大作业：整理闭卷条件下的科学事实与推理评测预实验。“闭卷”指测试时不提供外部检索结果；禁用检索不等于已证明整个运行环境物理断网。
+
+## 预实验方向
+
+BenchFood：基于 USDA FoodData Central 中 SR Legacy 与 Foundation Foods 的数据差异，考察模型对来源和数值的判断。
+
+ReasonLab：围绕生态、有机化学和食品真实数据构造判断题，并探索密度相关任务。现有结果是小规模预实验，尚不足以证明稳定短板。
+
+EvidencePilot：探索隐含假设、错误归因及理论适用边界；仍在进行中，结果待核验。
+
+## 当前状态
+
+本仓库目前是项目概览；实验文件、原始回答和数据尚未上传。各方向均为探索性工作，不应将观察到的错误归因于断网，也不应视为已验证的通用结论。
+
+## 后续工作
+
+固定题目与参考答案，记录数据来源、模型版本、提示、工具设置与评分方法；检查来源许可和数据泄漏，增加对照、重复运行及人工复核，再报告不确定性。
+
+数据来源示例：[USDA FoodData Central](https://fdc.nal.usda.gov/download-datasets/)
